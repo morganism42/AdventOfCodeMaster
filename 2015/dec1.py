@@ -3,13 +3,13 @@ from aocd import get_data, submit
 data = get_data(year=2015, day=1)
 
 
-def solve1(data):
-	return data.count('(') - data.count(')')
+def solve1(Data):
+	return Data.count('(') - Data.count(')')
 
 
-def solve2(data):
+def solve2(Data):
 	floor = 0
-	for i, c in enumerate(data):
+	for i, c in enumerate(Data):
 		if c == '(':
 			floor += 1
 		else:
